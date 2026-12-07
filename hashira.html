@@ -48,28 +48,32 @@ h1 {
 <h1>⚔️ Which Hashira Are You? ⚔️</h1>
 
 <div class="question">
-<button>A) Rain 🌊</button>
-<button>B) Sunshine 🔥</button>
-<button>C) Fog 🌫️</button>
-<button>D) Spring Breeze 🦋</button>
-<button>E) Storm Clouds 🐍</button>
-<button>F) Gentle Snowfall 🪨</button>
-<button>G) Rainbow 💖</button>
-<button>H) Strong Winds 💨</button>
-<button>I) Fireworks ⚡</button>
-</div>
+<div id="q1">
 
-<div class="question">
+<h2>1. Pick a weather type</h2>
+
+<button onclick="nextQuestion('q1','q2')">A) Rain 🌊</button>
+
+<button onclick="nextQuestion('q1','q2')">B) Sunshine 🔥</button>
+
+<button onclick="nextQuestion('q1','q2')">C) Fog 🌫️</button>
+
+<div id="q2" style="display:none;">
+
 <h2>2. Your friends come to you because you're...</h2>
-<p>A) Reliable</p>
-<p>B) Encouraging</p>
-<p>C) Easy-going</p>
-<p>D) Clever</p>
-<p>E) Honest</p>
-<p>F) Wise</p>
-<p>G) Caring</p>
-<p>H) Protective</p>
-<p>I) Fun</p>
+
+<button onclick="nextQuestion('q2','q3')">
+A) Reliable
+</button>
+
+<button onclick="nextQuestion('q2','q3')">
+B) Encouraging
+</button>
+
+<button onclick="nextQuestion('q2','q3')">
+C) Easy-going
+</button>
+
 </div>
 
 <div class="question">
@@ -189,5 +193,14 @@ h1 {
 <p>⚡ Tengen Uzui</p>
 </div>
 
+    <script>
+
+function nextQuestion(current, next) {
+    document.getElementById(current).style.display = "none";
+    document.getElementById(next).style.display = "block";
+}
+
+</script>
+    
 </body>
 </html>
