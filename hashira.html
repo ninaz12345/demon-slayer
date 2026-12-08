@@ -4,41 +4,38 @@
 <title>Which Hashira Are You?</title>
 
 <style>
-body {
-    background: #CCCCFF;
-    font-family: Arial, sans-serif;
-    text-align: center;
-    padding: 20px;
-    button {
-    background: #8b80f9;
-    color: white;
-    border: none;
-    padding: 12px 20px;
-    margin: 6px;
-    border-radius: 10px;
-    font-size: 16px;
-    cursor: pointer;
- <button onclick="this.style.background='#7d6df5'; this.style.color='white';">
-A) Rain 🌊
-</button
+body{
+background:#CCCCFF;
+font-family:Arial,sans-serif;
+text-align:center;
+padding:20px;
 }
 
-button:hover {
-    background: #7267e8;
-}
-}
-
-.question {
-    background: white;
-    margin: 20px auto;
-    padding: 20px;
-    border-radius: 15px;
-    width: 80%;
+.question{
+background:white;
+padding:20px;
+margin:20px auto;
+width:80%;
+border-radius:15px;
 }
 
-h1 {
-    font-family: "Comic Sans MS", cursive;
-    color: #7d6df5;
+button{
+background:#8b80f9;
+color:white;
+border:none;
+padding:12px 20px;
+margin:6px;
+border-radius:10px;
+cursor:pointer;
+}
+
+button:hover{
+background:#7267e8;
+}
+
+h1{
+font-family:"Comic Sans MS",cursive;
+color:#7d6df5;
 }
 </style>
 </head>
@@ -47,284 +44,167 @@ h1 {
 
 <h1>⚔️ Which Hashira Are You? ⚔️</h1>
 
-<div class="question">
-<div id="q1">
+<div class="question" id="quiz">
 
-<h2>1. Pick a weather type</h2>
+<h2 id="question"></h2>
 
-<button onclick="this.style.background='#7d6df5';nextQuestion('q1','q2')">A) Rain 🌊</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q1','q2')">B) Sunshine 🔥</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q1','q2')">C) Fog 🌫️</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q1','q2')">D) Spring Breeze 🦋</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q1','q2')">E) Storm Clouds 🐍</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q1','q2')">F) Gentle Snowfall 🪨</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q1','q2')">G) Rainbow 💖</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q1','q2')">H) Strong Winds 💨</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q1','q2')">I) Fireworks at Night ⚡</button>
+<div id="answers"></div>
 
 </div>
 
-    <div id="q2" style="display:none;">
-    
+<div class="question" id="result" style="display:none;">
 
-<h2>2. Your friends come to you because you're...</h2>
+<h1>Your Hashira Is...</h1>
 
-<button onclick="this.style.background='#7d6df5';nextQuestion('q2','q3')">
-A) Reliable 🌊
-</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q2','q3')">
-B) Encouraging 🔥
-</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q2','q3')">
-C) Easy-going 🌫️
-</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q2','q3')">
-D) Clever 🦋
-</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q2','q3')">
-E) Honest 🐍
-</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q2','q3')">
-F) Wise 🪨
-</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q2','q3')">
-G) Caring 💖
-</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q2','q3')">
-H) Protective 💨
-</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q2','q3')">
-I) Fun ⚡
-</button>
+<h2 id="resultText"></h2>
 
 </div>
 
-<div id="q3" style="display:none;">
-
-<h2>3. Pick a hobby</h2>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q3','q4')">A) Walking alone 🌊</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q3','q4')">B) Sports 🔥</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q3','q4')">C) Daydreaming 🌫️</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q3','q4')">D) Reading 🦋</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q3','q4')">E) Puzzles 🐍</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q3','q4')">F) Volunteering 🪨</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q3','q4')">G) Baking 💖</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q3','q4')">H) Martial Arts 💨</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q3','q4')">I) Performing ⚡</button>
-
-</div>
-
-<div id="q4" style="display:none;">
-
-<h2>4. Which quality matters most?</h2>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q4','q5')">A) Loyalty 🌊</button>
-<button onclick="this.style.background='#7d6df5';nextQuestion('q4','q5')">B) Courage 🔥</button>
-<button onclick="this.style.background='#7d6df5';nextQuestion('q4','q5')">C) Freedom 🌫️</button>
-<button onclick="this.style.background='#7d6df5';nextQuestion('q4','q5')">D) Intelligence 🦋</button>
-<button onclick="this.style.background='#7d6df5';nextQuestion('q4','q5')">E) Trust 🐍</button>
-<button onclick="this.style.background='#7d6df5';nextQuestion('q4','q5')">F) Faith 🪨</button>
-<button onclick="this.style.background='#7d6df5';nextQuestion('q4','q5')">G) Kindness 💖</button>
-<button onclick="this.style.background='#7d6df5';nextQuestion('q4','q5')">H) Strength 💨</button>
-<button onclick="this.style.background='#7d6df5';nextQuestion('q4','q5')">I) Confidence ⚡</button>
-
-</div>
-
-<div id="q5" style="display:none;">
-
-<h2>5. Pick a pet</h2>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q5','q6')">A) Dog 🐕</button>
-<button onclick="this.style.background='#7d6df5';nextQuestion('q5','q6')">B) Golden Retriever🔥</button>
-<button onclick="this.style.background='#7d6df5';nextQuestion('q5','q6')">C) Bird 🐤 </button>
-<button onclick="this.style.background='#7d6df5';nextQuestion('q5','q6')">D) Butterfly 🦋</button>
-<button onclick="this.style.background='#7d6df5';nextQuestion('q5','q6')">E) Snake 🐍</button>
-<button onclick="this.style.background='#7d6df5';nextQuestion('q5','q6')">F) rabbit 🐇 </button>
-<button onclick="this.style.background='#7d6df5';nextQuestion('q5','q6')">G) cat 😸 </button> 
-<button onclick="this.style.background='#7d6df5';nextQuestion('q5','q6')">H) wolf 🐺 </button>
- <button onclick="this.style.background='#7d6df5';nextQuestion('q5','q6')">I) peacock 🦚 </button>   
-
-    </div>
-    
-<div class="question">
-
-</div>
-
-
-<div id="q6" style="display:none;">
-
-<h2>6. In a team project, you...</h2>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q6','q7')">A) Work quietly 🌊</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q6','q7')">B) Motivate everyone 🔥</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q6','q7')">C) Go with the flow 🌫️</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q6','q7')">D) Make the plan 🦋</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q6','q7')">E) Check details 🐍</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q6','q7')">F) Help everybody 🪨</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q6','q7')">G) Keep morale high 💖</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q6','q7')">H) Take charge 💨</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q6','q7')">I) Make it memorable ⚡</button>
-
-</div>
-
-    <div id="q7" style="display:none;">
-<h2>7. Pick a colour</h2>
-<button onclick="this.style.background='#7d6df5';nextQuestion('q7','q8')">A) Blue 🌊</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q7','q8')">B) Orange 🔥</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q7','q8')">C) Teal 🌫️</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q7','q8')">D) Purple 🦋</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q7','q8')">E) Black 🐍</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q7','q8')">F) Grey 🪨</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q7','q8')">G) Pink 💖</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q7','q8')">H) White 💨</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q7','q8')">I) Gold ⚡</button>
-</div>
-
-    <div id="q8" style="display:none;">
-<h2>8. What annoys you most?</h2>
-<button onclick="this.style.background='#7d6df5';nextQuestion('q8','q9')">A) Betrayal 🌊</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q8','q9')">B) Giving up 🔥</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q8','q9')">C) Being controlled 🌫️</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q8','q9')">D) Ignorance 🦋</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q8','q9')">E) Dishonesty 🐍</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q8','q9')">F) Cruelty 🪨</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q8','q9')">G) Mean People 💖</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q8','q9')">H) Weak Excuses 💨</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q8','q9')">I) Boring Situations ⚡</button>
-</div>
-
-    <div id="q9" style="display:none;">
-     <h2>9. pick a dream job...</h2>
-<button onclick="this.style.background='#7d6df5';nextQuestion('q9','q10')">A) Lifeguard 🌊</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q9','q10')">B) Coach 🔥</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q9','q10')">C) Artist 🌫️</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q9','q10')">D) Scientist 🦋</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q9','q10')">E) Detective 🐍</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q9','q10')">F) Teacher 🪨</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q9','q10')">G) Counsellor 💖</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q9','q10')">H) Soldier 💨</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q9','q10')">I) Actor ⚡</button>
-
-</div>
-
-    <div id="q10" style="display:none;">
-        <h2>10. pick a superpower...</h2>
-<button onclick="this.style.background='#7d6df5';nextQuestion('q10','result')">
-A) Water Control 🌊
-</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q10','result')">
-B) Fire Control 🔥
-</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q10','result')">
-C) Invisibility 🌫️
-</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q10','result')">
-D) Genius Intellect 🦋
-</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q10','result')">
-E) Mind Reading 🐍
-</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q10','result')">
-F) Healing 🪨
-</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q10','result')">
-G) Empathy 💖
-</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q10','result')">
-H) Super Strength 💨
-</button>
-
-<button onclick="this.style.background='#7d6df5';nextQuestion('q10','result')">
-I) Teleportation ⚡
-</button>
-</div>
-
-<div id="result" style="display:none;">
-
-<h2>⚔️ Results ⚔️</h2>
-<p>🌊 Giyu Tomioka</p>
-<p>🔥 Kyojuro Rengoku</p>
-<p>🌫️ Muichiro Tokito</p>
-<p>🦋 Shinobu Kocho</p>
-<p>🐍 Obanai Iguro</p>
-<p>🪨 Gyomei Himejima</p>
-<p>💖 Mitsuri Kanroji</p>
-<p>💨 Sanemi Shinazugawa</p>
-<p>⚡ Tengen Uzui</p>
-</div>
-
- <script>
-
-function nextQuestion(current, next) {
-    document.getElementById(current).style.display = "none";
-    document.getElementById(next).style.display = "block";
-}
-
-</script>
-    
-</body>
-</html>
+<script>
+
+const questions = [
+
+{
+question:"1. Pick a weather type",
+answers:[
+["A","Rain 🌊"],
+["B","Sunshine 🔥"],
+["C","Fog 🌫️"],
+["D","Spring Breeze 🦋"],
+["E","Storm Clouds 🐍"],
+["F","Gentle Snowfall 🪨"],
+["G","Rainbow 💖"],
+["H","Strong Winds 💨"],
+["I","Fireworks ⚡"]
+]
+},
+
+{
+question:"2. Your friends come to you because you're...",
+answers:[
+["A","Reliable"],
+["B","Encouraging"],
+["C","Easy-going"],
+["D","Clever"],
+["E","Honest"],
+["F","Wise"],
+["G","Caring"],
+["H","Protective"],
+["I","Fun"]
+]
+},
+
+{
+question:"3. Pick a hobby",
+answers:[
+["A","Walking alone"],
+["B","Sports"],
+["C","Daydreaming"],
+["D","Reading"],
+["E","Puzzles"],
+["F","Volunteering"],
+["G","Baking"],
+["H","Martial Arts"],
+["I","Performing"]
+]
+},
+
+{
+question:"4. Which quality matters most?",
+answers:[
+["A","Loyalty"],
+["B","Courage"],
+["C","Freedom"],
+["D","Intelligence"],
+["E","Trust"],
+["F","Faith"],
+["G","Kindness"],
+["H","Strength"],
+["I","Confidence"]
+]
+},
+
+{
+question:"5. Pick a pet",
+answers:[
+["A","Dog 🐕"],
+["B","Golden Retriever"],
+["C","Bird 🐤"],
+["D","Butterfly 🦋"],
+["E","Snake 🐍"],
+["F","Rabbit 🐇"],
+["G","Cat 😸"],
+["H","Wolf 🐺"],
+["I","Peacock 🦚"]
+]
+},
+
+{
+question:"6. In a team project, you...",
+answers:[
+["A","Work quietly"],
+["B","Motivate everyone"],
+["C","Go with the flow"],
+["D","Make the plan"],
+["E","Check details"],
+["F","Help everybody"],
+["G","Keep morale high"],
+["H","Take charge"],
+["I","Make it memorable"]
+]
+},
+
+{
+question:"7. Pick a colour",
+answers:[
+["A","Blue"],
+["B","Orange"],
+["C","Teal"],
+["D","Purple"],
+["E","Black"],
+["F","Grey"],
+["G","Pink"],
+["H","White"],
+["I","Gold"]
+]
+},
+
+{
+question:"8. What annoys you most?",
+answers:[
+["A","Betrayal"],
+["B","Giving up"],
+["C","Being controlled"],
+["D","Ignorance"],
+["E","Dishonesty"],
+["F","Cruelty"],
+["G","Mean people"],
+["H","Weak excuses"],
+["I","Boring situations"]
+]
+},
+
+{
+question:"9. Pick a dream job",
+answers:[
+["A","Lifeguard"],
+["B","Coach"],
+["C","Artist"],
+["D","Scientist"],
+["E","Detective"],
+["F","Teacher"],
+["G","Counsellor"],
+["H","Soldier"],
+["I","Actor"]
+]
+},
+
+{
+question:"10. Pick a superpower",
+answers:[
+["A","Water Control"],
+["B","Fire Control"],
+["C","Invisibility"],
+["D","Genius Intellect"],
+["E","Mind Reading"],
+["F","Healing"],
