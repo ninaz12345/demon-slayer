@@ -28,8 +28,8 @@ button{
 background:#8b80f9;
 color:white;
 border:none;
-padding:12px 20px;
-margin:6px;
+padding:12px;
+margin:5px;
 border-radius:10px;
 cursor:pointer;
 font-size:16px;
@@ -43,14 +43,11 @@ background:#7267e8;
 
 <body>
 
-<h1>⚔️ Which Hashira Are You? ⚔️</h1>
+<h1>⚔️✨ Which Hashira Are You? ✨⚔️</h1>
 
 <div class="quiz-box">
-
 <h2 id="question"></h2>
-
 <div id="answers"></div>
-
 </div>
 
 <script>
@@ -58,189 +55,180 @@ background:#7267e8;
 const questions = [
 
 {
-question:"1. Pick a weather type",
+question:"🌦️ 1. Pick a weather type",
 answers:[
-["A","Rain 🌊"],
-["B","Sunshine 🔥"],
-["C","Fog 🌫️"],
-["D","Spring Breeze 🦋"],
-["E","Storm Clouds 🐍"],
-["F","Gentle Snowfall 🪨"],
-["G","Rainbow 💖"],
-["H","Strong Winds 💨"],
-["I","Fireworks ⚡"]
+["A","🌊 Rain 🌧️"],
+["B","🔥 Sunshine ☀️"],
+["C","🌫️ Fog ☁️"],
+["D","🦋 Spring Breeze 🍃"],
+["E","🐍 Storm Clouds ⛈️"],
+["F","🪨 Gentle Snowfall ❄️"],
+["G","💖 Rainbow 🌈"],
+["H","💨 Strong Winds 🌪️"],
+["I","⚡ Fireworks 🎆"]
 ]
 },
 
 {
-question:"2. Your friends come to you because you're...",
+question:"👥 2. Your friends come to you because you're...",
 answers:[
-["A","Reliable"],
-["B","Encouraging"],
-["C","Easy-going"],
-["D","Clever"],
-["E","Honest"],
-["F","Wise"],
-["G","Caring"],
-["H","Protective"],
-["I","Fun"]
+["A","🌊 Reliable 🤝"],
+["B","🔥 Encouraging 💪"],
+["C","🌫️ Easy-going 😌"],
+["D","🦋 Clever 🧠"],
+["E","🐍 Honest ✅"],
+["F","🪨 Wise 📚"],
+["G","💖 Caring 🩷"],
+["H","💨 Protective 🛡️"],
+["I","⚡ Fun 🎉"]
 ]
 },
 
 {
-question:"3. Pick a hobby",
+question:"🎨 3. Pick a hobby",
 answers:[
-["A","Walking Alone"],
-["B","Sports"],
-["C","Daydreaming"],
-["D","Reading"],
-["E","Puzzles"],
-["F","Volunteering"],
-["G","Baking"],
-["H","Martial Arts"],
-["I","Performing"]
+["A","🌊 Walking Alone 🚶"],
+["B","🔥 Sports ⚽"],
+["C","🌫️ Daydreaming 💭"],
+["D","🦋 Reading 📖"],
+["E","🐍 Puzzles 🧩"],
+["F","🪨 Volunteering 🤲"],
+["G","💖 Baking 🧁"],
+["H","💨 Martial Arts 🥊"],
+["I","⚡ Performing 🎭"]
 ]
 },
 
 {
-question:"4. Which quality matters most?",
+question:"⭐ 4. Which quality matters most?",
 answers:[
-["A","Loyalty"],
-["B","Courage"],
-["C","Freedom"],
-["D","Intelligence"],
-["E","Trust"],
-["F","Faith"],
-["G","Kindness"],
-["H","Strength"],
-["I","Confidence"]
+["A","🌊 Loyalty 🤝"],
+["B","🔥 Courage 🦁"],
+["C","🌫️ Freedom 🕊️"],
+["D","🦋 Intelligence 🧠"],
+["E","🐍 Trust 🔒"],
+["F","🪨 Faith 🙏"],
+["G","💖 Kindness 💕"],
+["H","💨 Strength 💪"],
+["I","⚡ Confidence 😎"]
 ]
 },
 
 {
-question:"5. Pick a pet",
+question:"🐾 5. Pick a pet",
 answers:[
-["A","Dog 🐕"],
-["B","Golden Retriever"],
-["C","Bird 🐤"],
-["D","Butterfly 🦋"],
-["E","Snake 🐍"],
-["F","Rabbit 🐇"],
-["G","Cat 😸"],
-["H","Wolf 🐺"],
-["I","Peacock 🦚"]
+["A","🌊 Dog 🐕"],
+["B","🔥 Golden Retriever 🦮"],
+["C","🌫️ Bird 🐦"],
+["D","🦋 Butterfly 🦋"],
+["E","🐍 Snake 🐍"],
+["F","🪨 Rabbit 🐇"],
+["G","💖 Cat 🐱"],
+["H","💨 Wolf 🐺"],
+["I","⚡ Peacock 🦚"]
 ]
 },
 
 {
-question:"6. In a team project, you...",
+question:"📚 6. In a team project, you...",
 answers:[
-["A","Work quietly"],
-["B","Motivate everyone"],
-["C","Go with the flow"],
-["D","Make the plan"],
-["E","Check details"],
-["F","Help everybody"],
-["G","Keep morale high"],
-["H","Take charge"],
-["I","Make it memorable"]
+["A","🌊 Work Quietly 🤫"],
+["B","🔥 Motivate Everyone 📣"],
+["C","🌫️ Go With The Flow 🌊"],
+["D","🦋 Make The Plan 📝"],
+["E","🐍 Check Details 🔍"],
+["F","🪨 Help Everybody 🤝"],
+["G","💖 Keep Morale High 🌸"],
+["H","💨 Take Charge 👑"],
+["I","⚡ Make It Memorable ✨"]
 ]
 },
 
 {
-question:"7. Pick a colour",
+question:"🌈 7. Pick a colour",
 answers:[
-["A","Blue"],
-["B","Orange"],
-["C","Teal"],
-["D","Purple"],
-["E","Black"],
-["F","Grey"],
-["G","Pink"],
-["H","White"],
-["I","Gold"]
+["A","🌊 Blue 💙"],
+["B","🔥 Orange 🧡"],
+["C","🌫️ Teal 🩵"],
+["D","🦋 Purple 💜"],
+["E","🐍 Black 🖤"],
+["F","🪨 Grey 🩶"],
+["G","💖 Pink 🩷"],
+["H","💨 White 🤍"],
+["I","⚡ Gold 💛"]
 ]
 },
 
 {
-question:"8. What annoys you most?",
+question:"😤 8. What annoys you most?",
 answers:[
-["A","Betrayal"],
-["B","Giving up"],
-["C","Being controlled"],
-["D","Ignorance"],
-["E","Dishonesty"],
-["F","Cruelty"],
-["G","Mean people"],
-["H","Weak excuses"],
-["I","Boring situations"]
+["A","🌊 Betrayal 💔"],
+["B","🔥 Giving Up 😤"],
+["C","🌫️ Being Controlled 🎭"],
+["D","🦋 Ignorance 🙄"],
+["E","🐍 Dishonesty 🤥"],
+["F","🪨 Cruelty 😠"],
+["G","💖 Mean People 😢"],
+["H","💨 Weak Excuses 🚫"],
+["I","⚡ Boring Situations 😴"]
 ]
 },
 
 {
-question:"9. Pick a dream job",
+question:"💼 9. Pick a dream job",
 answers:[
-["A","Lifeguard"],
-["B","Coach"],
-["C","Artist"],
-["D","Scientist"],
-["E","Detective"],
-["F","Teacher"],
-["G","Counsellor"],
-["H","Soldier"],
-["I","Actor"]
+["A","🌊 Lifeguard 🛟"],
+["B","🔥 Coach 🏆"],
+["C","🌫️ Artist 🎨"],
+["D","🦋 Scientist 🔬"],
+["E","🐍 Detective 🕵️"],
+["F","🪨 Teacher 🍎"],
+["G","💖 Counsellor 🤗"],
+["H","💨 Soldier ⚔️"],
+["I","⚡ Actor 🎬"]
 ]
 },
 
 {
-question:"10. Pick a superpower",
+question:"✨ 10. Pick a superpower",
 answers:[
-["A","Water Control 🌊"],
-["B","Fire Control 🔥"],
-["C","Invisibility 🌫️"],
-["D","Genius Intellect 🦋"],
-["E","Mind Reading 🐍"],
-["F","Healing 🪨"],
-["G","Empathy 💖"],
-["H","Super Strength 💨"],
-["I","Teleportation ⚡"]
+["A","🌊 Water Control 💧"],
+["B","🔥 Fire Control 🔥"],
+["C","🌫️ Invisibility 👻"],
+["D","🦋 Genius Intellect 🧠"],
+["E","🐍 Mind Reading 🔮"],
+["F","🪨 Healing ❤️‍🩹"],
+["G","💖 Empathy 💞"],
+["H","💨 Super Strength 💪"],
+["I","⚡ Teleportation ✨"]
 ]
 }
 
 ];
 
-let currentQuestion = 0;
+let current = 0;
 
 let scores = {
-A:0,
-B:0,
-C:0,
-D:0,
-E:0,
-F:0,
-G:0,
-H:0,
-I:0
+A:0,B:0,C:0,D:0,E:0,F:0,G:0,H:0,I:0
 };
 
 function loadQuestion(){
 
-let q = questions[currentQuestion];
+let q = questions[current];
 
-document.getElementById("question").innerHTML =
-q.question;
+document.getElementById("question").innerHTML = q.question;
 
-let buttons = "";
+let html = "";
 
-q.answers.forEach(answer => {
+q.answers.forEach(function(answer){
 
-buttons +=
-`<button onclick="chooseAnswer('${answer[0]}')">${answer[1]}</button><br>`;
+html += "<button onclick=\"chooseAnswer('" + answer[0] + "')\">" +
+answer[1] +
+"</button><br>";
 
 });
 
-document.getElementById("answers").innerHTML =
-buttons;
+document.getElementById("answers").innerHTML = html;
 
 }
 
@@ -248,9 +236,9 @@ function chooseAnswer(letter){
 
 scores[letter]++;
 
-currentQuestion++;
+current++;
 
-if(currentQuestion < questions.length){
+if(current < questions.length){
 
 loadQuestion();
 
@@ -276,77 +264,23 @@ winner = key;
 
 }
 
-const hashira = {
-
-A:`🌊 Giyu Tomioka (Water Hashira)
-
-<b>Personality:</b>
-<ul>
-<li>Quiet and reserved</li>
-<li>Doesn't open up easily</li>
-<li>Extremely loyal to people they care about</li>
-<li>Prefers actions over words</li>
-<li>Often misunderstood</li>
-</ul>
-
-<b>Strengths:</b>
-<ul>
-<li>Reliable</li>
-<li>Calm under pressure</li>
-<li>Independent</li>
-<li>Trustworthy</li>
-</ul>
-
-<b>Weaknesses:</b>
-<ul>
-<li>Can seem distant</li>
-<li>Bottles up emotions</li>
-<li>Sometimes isolates themselves</li>
-</ul>
-
-<b>You might be Giyu if...</b>
-<ul>
-<li>You enjoy alone time.</li>
-<li>You have a small circle of close friends.</li>
-<li>People think you're quiet until they get to know you.</li>
-</ul>`,
-
-B:`🔥 Kyojuro Rengoku (Flame Hashira)
-
-<b>Personality:</b>
-<ul>
-<li>Positive and energetic</li>
-<li>Natural leader</li>
-<li>Encourages everyone around them</li>
-<li>Strong sense of justice</li>
-</ul>
-
-<b>Strengths:</b>
-<ul>
-<li>Courageous</li>
-<li>Motivating</li>
-<li>Determined</li>
-<li>Optimistic</li>
-</ul>
-
-<b>Weaknesses:</b>
-<ul>
-<li>Pushes themselves too hard</li>
-<li>Sometimes ignores their own struggles</li>
-</ul>
-
-<b>You might be Rengoku if...</b>
-<ul>
-<li>You never give up.</li>
-<li>People look to you for encouragement.</li>
-<li>You try to make others smile.</li>
-</ul>`;
+const results = {
+A:"🌊 Giyu Tomioka 🌊",
+B:"🔥 Kyojuro Rengoku 🔥",
+C:"🌫️ Muichiro Tokito 🌫️",
+D:"🦋 Shinobu Kocho 🦋",
+E:"🐍 Obanai Iguro 🐍",
+F:"🪨 Gyomei Himejima 🪨",
+G:"💖 Mitsuri Kanroji 💖",
+H:"💨 Sanemi Shinazugawa 💨",
+I:"⚡ Tengen Uzui ⚡"
+};
 
 document.getElementById("question").innerHTML =
-"🎉 Your Hashira Is...";
+"🎉⚔️ YOUR HASHIRA IS... ⚔️🎉";
 
 document.getElementById("answers").innerHTML =
-`<h2>${hashira[winner]}</h2>`;
+"<h2>" + results[winner] + "</h2>";
 
 }
 
