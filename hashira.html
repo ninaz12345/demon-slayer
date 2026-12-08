@@ -264,18 +264,297 @@ winner = key;
 
 }
 
-const results = {
-A:"🌊 Giyu Tomioka 🌊",
-B:"🔥 Kyojuro Rengoku 🔥",
-C:"🌫️ Muichiro Tokito 🌫️",
-D:"🦋 Shinobu Kocho 🦋",
-E:"🐍 Obanai Iguro 🐍",
-F:"🪨 Gyomei Himejima 🪨",
-G:"💖 Mitsuri Kanroji 💖",
-H:"💨 Sanemi Shinazugawa 💨",
-I:"⚡ Tengen Uzui ⚡"
-};
+const hashira = {
 
+A:`🌊 Giyu Tomioka (Water Hashira)
+
+<br><br><b>Personality:</b>
+<ul>
+<li>Quiet and reserved</li>
+<li>Doesn't open up easily</li>
+<li>Extremely loyal to people they care about</li>
+<li>Prefers actions over words</li>
+<li>Often misunderstood</li>
+</ul>
+
+<b>Strengths:</b>
+<ul>
+<li>Reliable</li>
+<li>Calm under pressure</li>
+<li>Independent</li>
+<li>Trustworthy</li>
+</ul>
+
+<b>Weaknesses:</b>
+<ul>
+<li>Can seem distant</li>
+<li>Bottles up emotions</li>
+<li>Sometimes isolates themselves</li>
+</ul>
+
+<b>You might be Giyu if...</b>
+<ul>
+<li>You enjoy alone time.</li>
+<li>You have a small circle of close friends.</li>
+<li>People think you're quiet until they get to know you.</li>
+</ul>
+`,
+
+B:`🔥 Kyojuro Rengoku (Flame Hashira)
+
+<br><br><b>Personality:</b>
+<ul>
+<li>Positive and energetic</li>
+<li>Natural leader</li>
+<li>Encourages everyone around them</li>
+<li>Strong sense of justice</li>
+</ul>
+
+<b>Strengths:</b>
+<ul>
+<li>Courageous</li>
+<li>Motivating</li>
+<li>Determined</li>
+<li>Optimistic</li>
+</ul>
+
+<b>Weaknesses:</b>
+<ul>
+<li>Pushes themselves too hard</li>
+<li>Sometimes ignores their own struggles</li>
+</ul>
+
+<b>You might be Rengoku if...</b>
+<ul>
+<li>You never give up.</li>
+<li>People look to you for encouragement.</li>
+<li>You try to make others smile.</li>
+</ul>
+`,
+
+C:`🌫️ Muichiro Tokito (Mist Hashira)
+
+<br><br><b>Personality:</b>
+<ul>
+<li>Thoughtful</li>
+<li>Dreamy</li>
+<li>Calm</li>
+<li>Often lost in thought</li>
+</ul>
+
+<b>Strengths:</b>
+<ul>
+<li>Creative</li>
+<li>Intelligent</li>
+<li>Adaptable</li>
+<li>Learns very quickly</li>
+</ul>
+
+<b>Weaknesses:</b>
+<ul>
+<li>Forgetful</li>
+<li>Can appear detached</li>
+<li>Sometimes struggles to express feelings</li>
+</ul>
+
+<b>You might be Muichiro if...</b>
+<ul>
+<li>You daydream a lot.</li>
+<li>You enjoy quiet moments.</li>
+<li>You're smarter than people realise.</li>
+</ul>
+`,
+
+D:`🦋 Shinobu Kocho (Insect Hashira)
+
+<br><br><b>Personality:</b>
+<ul>
+<li>Clever</li>
+<li>Observant</li>
+<li>Polite on the surface</li>
+<li>Hides deeper emotions</li>
+</ul>
+
+<b>Strengths:</b>
+<ul>
+<li>Strategic</li>
+<li>Intelligent</li>
+<li>Quick thinker</li>
+<li>Great at reading people</li>
+</ul>
+
+<b>Weaknesses:</b>
+<ul>
+<li>Overthinks</li>
+<li>Keeps emotions hidden</li>
+<li>Can be sarcastic</li>
+</ul>
+
+<b>You might be Shinobu if...</b>
+<ul>
+<li>You solve problems with your brain.</li>
+<li>You're always planning ahead.</li>
+<li>You notice details others miss.</li>
+</ul>
+`,
+
+E:`🐍 Obanai Iguro (Serpent Hashira)
+
+<b>Personality:</b>
+<ul>
+<li>Serious</li>
+<li>Reserved</li>
+<li>Extremely loyal</li>
+<li>Perfectionist</li>
+</ul>
+
+<b>Strengths:</b>
+<ul>
+<li>Dedicated</li>
+<li>Disciplined</li>
+<li>Protective</li>
+<li>Focused</li>
+</ul>
+
+<b>Weaknesses:</b>
+<ul>
+<li>Stubborn</li>
+<li>Harsh on themselves</li>
+<li>Finds it difficult to trust people</li>
+</ul>
+
+<b>You might be Obanai if...</b>
+<ul>
+<li>You have high standards.</li>
+<li>You value loyalty above almost everything.</li>
+<li>You notice mistakes instantly.</li>
+</ul>`,
+
+F:`🪨 Gyomei Himejima (Stone Hashira)
+
+<b>Personality:</b>
+<ul>
+<li>Wise</li>
+<li>Gentle</li>
+<li>Mature</li>
+<li>Compassionate</li>
+</ul>
+
+<b>Strengths:</b>
+<ul>
+<li>Patient</li>
+<li>Protective</li>
+<li>Emotionally strong</li>
+<li>Dependable</li>
+</ul>
+
+<b>Weaknesses:</b>
+<ul>
+<li>Carries heavy emotional burdens</li>
+<li>Sometimes worries too much</li>
+</ul>
+
+<b>You might be Gyomei if...</b>
+<ul>
+<li>Friends ask you for advice.</li>
+<li>You look after other people.</li>
+<li>You stay calm during chaos.</li>
+</ul>`,
+
+G:`💖 Mitsuri Kanroji (Love Hashira)
+
+<b>Personality:</b>
+<ul>
+<li>Friendly</li>
+<li>Loving</li>
+<li>Emotional</li>
+<li>Outgoing</li>
+</ul>
+
+<b>Strengths:</b>
+<ul>
+<li>Kind-hearted</li>
+<li>Supportive</li>
+<li>Optimistic</li>
+<li>Makes people feel welcome</li>
+</ul>
+
+<b>Weaknesses:</b>
+<ul>
+<li>Sensitive</li>
+<li>Can take things personally</li>
+</ul>
+
+<b>You might be Mitsuri if...</b>
+<ul>
+<li>You love making friends.</li>
+<li>You care deeply about everyone.</li>
+<li>You wear your heart on your sleeve.</li>
+</ul>`,
+
+H:`💨 Sanemi Shinazugawa (Wind Hashira)
+
+<b>Personality:</b>
+<ul>
+<li>Fierce</li>
+<li>Tough</li>
+<li>Protective</li>
+<li>Strong-willed</li>
+</ul>
+
+<b>Strengths:</b>
+<ul>
+<li>Brave</li>
+<li>Resilient</li>
+<li>Determined</li>
+<li>Never backs down</li>
+</ul>
+
+<b>Weaknesses:</b>
+<ul>
+<li>Hot-headed</li>
+<li>Impatient</li>
+<li>Can come across as intimidating</li>
+</ul>
+
+<b>You might be Sanemi if...</b>
+<ul>
+<li>You defend the people you love fiercely.</li>
+<li>You hate seeing injustice.</li>
+<li>You keep fighting no matter what.</li>
+</ul>`,
+
+I:`⚡ Tengen Uzui (Sound Hashira)
+
+<b>Personality:</b>
+<ul>
+<li>Confident</li>
+<li>Charismatic</li>
+<li>Adventurous</li>
+<li>Fun-loving</li>
+</ul>
+
+<b>Strengths:</b>
+<ul>
+<li>Leadership</li>
+<li>Creativity</li>
+<li>Confidence</li>
+<li>Social skills</li>
+</ul>
+
+<b>Weaknesses:</b>
+<ul>
+<li>Can be dramatic</li>
+<li>Sometimes acts before thinking</li>
+</ul>
+
+<b>You might be Tengen if...</b>
+<ul>
+<li>You love being the centre of attention.</li>
+<li>You enjoy excitement and new experiences.</li>
+<li>You bring energy wherever you go.</li>
+</ul>`
+};
 document.getElementById("question").innerHTML =
 "🎉⚔️ YOUR HASHIRA IS... ⚔️🎉";
 
